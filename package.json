@@ -6,7 +6,7 @@
 	"author": "intrnl",
 	"license": "MIT",
 	"repository": {
-		"url": "https://github.com/intrnl/js-xxhash64"
+		"url": "https://codeberg.org/intrnl/js-xxhash64"
 	},
 	"files": ["src/"],
 	"main": "src/index.js"
